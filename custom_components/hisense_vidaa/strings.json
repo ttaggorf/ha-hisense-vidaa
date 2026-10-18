@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hisense VIDAA TV",
+        "description": "Turn the TV fully on first. Enter its IP address (give it a DHCP reservation) and its MAC address (used to wake it with Wake-on-LAN). Only fill in the certificate fields if the diagnostic tool showed your TV demands a client certificate.",
+        "data": {
+          "host": "TV IP address",
+          "mac": "TV MAC address",
+          "name": "Name",
+          "use_tls": "Use TLS (leave on unless the diagnostic tool says plain)",
+          "certfile": "Client certificate file (optional, path under /config)",
+          "keyfile": "Client key file (optional, path under /config)"
+        }
+      },
+      "pin": {
+        "title": "Pair with the TV",
+        "description": "{note}",
+        "data": {
+          "pin": "4-digit code"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the TV: {error}",
+      "cert_not_found": "File not found: {error}",
+      "invalid_mac": "That does not look like a MAC address (e.g. AA:BB:CC:DD:EE:FF).",
+      "invalid_pin": "The TV rejected that code. A fresh one should now be on screen.",
+      "no_reply": "The TV did not reply to the code in time. Try again."
+    },
+    "abort": {
+      "already_configured": "This TV is already set up."
+    }
+  }
+}
