@@ -23,7 +23,7 @@ import socket
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-CLIENT_PY = HERE.parent / "custom_components" / "hisense_vidaa" / "vidaa_client.py"
+CLIENT_PY = HERE.parent / "custom_components" / "hisense_vidaa_local" / "vidaa_client.py"
 
 
 def load_client_module():

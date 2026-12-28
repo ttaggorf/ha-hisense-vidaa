@@ -1,6 +1,6 @@
 """Constants for the Hisense VIDAA integration."""
 
-DOMAIN = "hisense_vidaa"
+DOMAIN = "hisense_vidaa_local"
 DEFAULT_NAME = "Hisense TV"
 
 CONF_MAC = "mac"

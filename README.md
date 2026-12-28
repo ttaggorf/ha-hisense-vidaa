@@ -48,8 +48,16 @@ output into an issue if you need help.
 
 ### Manual
 
-Copy `custom_components/hisense_vidaa` into your `config/custom_components/` folder and
+Copy `custom_components/hisense_vidaa_local` into your `config/custom_components/` folder and
 restart.
+
+### Using it next to the community "VIDAA Smart TV" integration
+
+This integration's domain is `hisense_vidaa_local`, so it can sit alongside the
+community `vidaa` integration (for example one TV on each). Versions before 0.1.1 used the
+domain `hisense_vidaa`, which the community integration also treats as its old name and
+may try to migrate. If you installed 0.1.0, rename the folder to `hisense_vidaa_local`,
+remove the old config entry and add the TV again.
 
 ## Set up
 
@@ -115,7 +123,7 @@ data:
 ```yaml
 logger:
   logs:
-    custom_components.hisense_vidaa: debug
+    custom_components.hisense_vidaa_local: debug
 ```
 
 ## Credits
